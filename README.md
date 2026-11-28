@@ -11,7 +11,8 @@ Claude Code keeps sign-in, settings and session history in a config directory, `
 ## Requirements
 
 - Claude Code installed, with `claude` on your `PATH`
-- zsh (the default shell on macOS). Tested on macOS. Windows is not supported.
+- zsh (the default shell on macOS). Tested on macOS.
+- Windows: the same idea works, but these commands are written for zsh and haven't been tested on Windows. Inside WSL they should work as they are, though that hasn't been tested either.
 
 ## Usage
 

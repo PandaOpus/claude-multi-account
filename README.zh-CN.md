@@ -11,7 +11,8 @@ Claude Code 把登录信息、设置和会话记录放在一个配置目录里�
 ## 环境要求
 
 - 已安装 Claude Code，终端里能直接运行 `claude`
-- zsh（macOS 的默认 shell）。在 macOS 上测过；不支持 Windows
+- zsh（macOS 的默认 shell）。在 macOS 上测过。
+- Windows：原理相同，但这里的命令是 zsh 写法，没有在 Windows 上测试过；WSL 里应该可以直接用，但同样没有测试过。
 
 ## 使用
 
